@@ -1,0 +1,10 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{miestilo}[2026/12/06 Paquete local de ejemplo]
+
+\newcommand{\cajaaviso}[1]{%
+  \par\medskip\noindent
+  \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\textbf{Aviso:} #1}}%
+  \par\medskip
+}
+
+\newcommand{\resaltar}[1]{\textbf{\emph{#1}}}

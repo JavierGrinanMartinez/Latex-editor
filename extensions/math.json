@@ -1,0 +1,822 @@
+{
+  "id": "math",
+  "name": "Matemáticas",
+  "description": "Comandos matemáticos, letras griegas, operadores, matrices y entornos de ecuaciones.",
+  "order": 2,
+  "commands": [
+    {
+      "trigger": "\\frac",
+      "label": "\\frac{num}{den}",
+      "snippet": "\\frac{${1:a}}{${2:b}}${0}",
+      "detail": "Fracción estándar",
+      "category": "Estructuras"
+    },
+    {
+      "trigger": "\\dfrac",
+      "label": "\\dfrac{num}{den}",
+      "snippet": "\\dfrac{${1:a}}{${2:b}}${0}",
+      "detail": "Fracción en estilo display (grande)",
+      "category": "Estructuras",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "trigger": "\\sqrt",
+      "label": "\\sqrt{x}",
+      "snippet": "\\sqrt{${1:x}}${0}",
+      "detail": "Raíz cuadrada",
+      "category": "Estructuras"
+    },
+    {
+      "trigger": "\\sum",
+      "label": "\\sum_{i=1}^{n}",
+      "snippet": "\\sum_{${1:i=1}}^{${2:n}} ${0}",
+      "detail": "Sumatorio con límites inferior y superior",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\int",
+      "label": "\\int_{a}^{b}",
+      "snippet": "\\int_{${1:a}}^{${2:b}} ${3:f(x)} \\, d${4:x}${0}",
+      "detail": "Integral definida",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\iint",
+      "label": "\\iint",
+      "snippet": "\\iint_{${1:D}} ${2:f(x,y)} \\, d${3:A}${0}",
+      "detail": "Integral doble",
+      "category": "Operadores",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "trigger": "\\oint",
+      "label": "\\oint",
+      "snippet": "\\oint_{${1:C}} ${2:f} \\, d${3:s}${0}",
+      "detail": "Integral de contorno cerrado",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\lim",
+      "label": "\\lim_{x \\to \\infty}",
+      "snippet": "\\lim_{${1:x \\to \\infty}} ${0}",
+      "detail": "Límite matemático",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\prod",
+      "label": "\\prod_{i=1}^{n}",
+      "snippet": "\\prod_{${1:i=1}}^{${2:n}} ${0}",
+      "detail": "Productorio con límites",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\partial",
+      "label": "\\partial",
+      "snippet": "\\partial",
+      "detail": "Símbolo de derivada parcial",
+      "category": "Cálculo"
+    },
+    {
+      "trigger": "\\nabla",
+      "label": "\\nabla",
+      "snippet": "\\nabla",
+      "detail": "Operador nabla / gradiente",
+      "category": "Cálculo"
+    },
+    {
+      "trigger": "\\infty",
+      "label": "\\infty",
+      "snippet": "\\infty",
+      "detail": "Infinito (∞)",
+      "category": "Símbolos"
+    },
+    {
+      "trigger": "\\pm",
+      "label": "\\pm",
+      "snippet": "\\pm",
+      "detail": "Más o menos (±)",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\mp",
+      "label": "\\mp",
+      "snippet": "\\mp",
+      "detail": "Menos o más (∓)",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\times",
+      "label": "\\times",
+      "snippet": "\\times",
+      "detail": "Producto cartesiano o multiplicación (×)",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\cdot",
+      "label": "\\cdot",
+      "snippet": "\\cdot",
+      "detail": "Punto centrado de multiplicación (·)",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\div",
+      "label": "\\div",
+      "snippet": "\\div",
+      "detail": "Signo de división (÷)",
+      "category": "Operadores"
+    },
+    {
+      "trigger": "\\leq",
+      "label": "\\leq",
+      "snippet": "\\leq",
+      "detail": "Menor o igual que (≤)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\geq",
+      "label": "\\geq",
+      "snippet": "\\geq",
+      "detail": "Mayor o igual que (≥)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\neq",
+      "label": "\\neq",
+      "snippet": "\\neq",
+      "detail": "Distinto de (≠)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\approx",
+      "label": "\\approx",
+      "snippet": "\\approx",
+      "detail": "Aproximadamente igual (≈)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\equiv",
+      "label": "\\equiv",
+      "snippet": "\\equiv",
+      "detail": "Equivalente o congruente (≡)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\sim",
+      "label": "\\sim",
+      "snippet": "\\sim",
+      "detail": "Similar o distribuido según (~)",
+      "category": "Relaciones"
+    },
+    {
+      "trigger": "\\in",
+      "label": "\\in",
+      "snippet": "\\in",
+      "detail": "Pertenece a (∈)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\notin",
+      "label": "\\notin",
+      "snippet": "\\notin",
+      "detail": "No pertenece a (∉)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\subset",
+      "label": "\\subset",
+      "snippet": "\\subset",
+      "detail": "Subconjunto estricto (⊂)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\subseteq",
+      "label": "\\subseteq",
+      "snippet": "\\subseteq",
+      "detail": "Subconjunto o igual (⊆)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\cup",
+      "label": "\\cup",
+      "snippet": "\\cup",
+      "detail": "Unión de conjuntos (∪)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\cap",
+      "label": "\\cap",
+      "snippet": "\\cap",
+      "detail": "Intersección de conjuntos (∩)",
+      "category": "Conjuntos"
+    },
+    {
+      "trigger": "\\forall",
+      "label": "\\forall",
+      "snippet": "\\forall",
+      "detail": "Cuantificador universal: para todo (∀)",
+      "category": "Lógica"
+    },
+    {
+      "trigger": "\\exists",
+      "label": "\\exists",
+      "snippet": "\\exists",
+      "detail": "Cuantificador existencial: existe (∃)",
+      "category": "Lógica"
+    },
+    {
+      "trigger": "\\rightarrow",
+      "label": "\\rightarrow",
+      "snippet": "\\rightarrow",
+      "detail": "Flecha a la derecha (→)",
+      "category": "Flechas"
+    },
+    {
+      "trigger": "\\Rightarrow",
+      "label": "\\Rightarrow",
+      "snippet": "\\Rightarrow",
+      "detail": "Implicación lógica (⇒)",
+      "category": "Flechas"
+    },
+    {
+      "trigger": "\\leftrightarrow",
+      "label": "\\leftrightarrow",
+      "snippet": "\\leftrightarrow",
+      "detail": "Flecha bidireccional (↔)",
+      "category": "Flechas"
+    },
+    {
+      "trigger": "\\Leftrightarrow",
+      "label": "\\Leftrightarrow",
+      "snippet": "\\Leftrightarrow",
+      "detail": "Equivalencia lógica: si y solo si (⇔)",
+      "category": "Flechas"
+    },
+    {
+      "trigger": "\\mathbb",
+      "label": "\\mathbb{R}",
+      "snippet": "\\mathbb{${1:R}}${0}",
+      "detail": "Tipografía de conjuntos numéricos (ℝ, ℕ, ℤ)",
+      "category": "Tipografía",
+      "requiresPackage": "amssymb"
+    },
+    {
+      "trigger": "\\mathcal",
+      "label": "\\mathcal{L}",
+      "snippet": "\\mathcal{${1:L}}${0}",
+      "detail": "Tipografía caligráfica matemática",
+      "category": "Tipografía"
+    },
+    {
+      "trigger": "\\mathbf",
+      "label": "\\mathbf{v}",
+      "snippet": "\\mathbf{${1:v}}${0}",
+      "detail": "Negrita matemática (vectores o matrices)",
+      "category": "Tipografía"
+    },
+    {
+      "trigger": "\\text",
+      "label": "\\text{texto}",
+      "snippet": "\\text{${1:texto}}${0}",
+      "detail": "Texto normal dentro de modo matemático",
+      "category": "Tipografía",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "trigger": "\\hat",
+      "label": "\\hat{x}",
+      "snippet": "\\hat{${1:x}}${0}",
+      "detail": "Acento circunflejo / estimador",
+      "category": "Acentos"
+    },
+    {
+      "trigger": "\\bar",
+      "label": "\\bar{x}",
+      "snippet": "\\bar{${1:x}}${0}",
+      "detail": "Barra superior / media / conjugado",
+      "category": "Acentos"
+    },
+    {
+      "trigger": "\\vec",
+      "label": "\\vec{v}",
+      "snippet": "\\vec{${1:v}}${0}",
+      "detail": "Flecha de vector sobre el símbolo",
+      "category": "Acentos"
+    },
+    {
+      "trigger": "\\sin",
+      "label": "\\sin",
+      "snippet": "\\sin(${1:x})${0}",
+      "detail": "Función seno",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\cos",
+      "label": "\\cos",
+      "snippet": "\\cos(${1:x})${0}",
+      "detail": "Función coseno",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\tan",
+      "label": "\\tan",
+      "snippet": "\\tan(${1:x})${0}",
+      "detail": "Función tangente",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\ln",
+      "label": "\\ln",
+      "snippet": "\\ln(${1:x})${0}",
+      "detail": "Logaritmo neperiano",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\log",
+      "label": "\\log",
+      "snippet": "\\log(${1:x})${0}",
+      "detail": "Logaritmo",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\exp",
+      "label": "\\exp",
+      "snippet": "\\exp(${1:x})${0}",
+      "detail": "Función exponencial",
+      "category": "Funciones"
+    },
+    {
+      "trigger": "\\alpha",
+      "label": "\\alpha",
+      "snippet": "\\alpha",
+      "detail": "Letra griega alfa minúscula (α)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\beta",
+      "label": "\\beta",
+      "snippet": "\\beta",
+      "detail": "Letra griega beta minúscula (β)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\gamma",
+      "label": "\\gamma",
+      "snippet": "\\gamma",
+      "detail": "Letra griega gamma minúscula (γ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\delta",
+      "label": "\\delta",
+      "snippet": "\\delta",
+      "detail": "Letra griega delta minúscula (δ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\epsilon",
+      "label": "\\epsilon",
+      "snippet": "\\epsilon",
+      "detail": "Letra griega épsilon minúscula (ϵ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\varepsilon",
+      "label": "\\varepsilon",
+      "snippet": "\\varepsilon",
+      "detail": "Variante de épsilon minúscula (ε)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\theta",
+      "label": "\\theta",
+      "snippet": "\\theta",
+      "detail": "Letra griega theta minúscula (θ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\lambda",
+      "label": "\\lambda",
+      "snippet": "\\lambda",
+      "detail": "Letra griega lambda minúscula (λ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\mu",
+      "label": "\\mu",
+      "snippet": "\\mu",
+      "detail": "Letra griega mu minúscula (μ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\pi",
+      "label": "\\pi",
+      "snippet": "\\pi",
+      "detail": "Letra griega pi minúscula (π)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\rho",
+      "label": "\\rho",
+      "snippet": "\\rho",
+      "detail": "Letra griega rho minúscula (ρ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\sigma",
+      "label": "\\sigma",
+      "snippet": "\\sigma",
+      "detail": "Letra griega sigma minúscula (σ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\tau",
+      "label": "\\tau",
+      "snippet": "\\tau",
+      "detail": "Letra griega tau minúscula (τ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\phi",
+      "label": "\\phi",
+      "snippet": "\\phi",
+      "detail": "Letra griega phi minúscula (ϕ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\varphi",
+      "label": "\\varphi",
+      "snippet": "\\varphi",
+      "detail": "Variante de phi minúscula (φ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\omega",
+      "label": "\\omega",
+      "snippet": "\\omega",
+      "detail": "Letra griega omega minúscula (ω)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Gamma",
+      "label": "\\Gamma",
+      "snippet": "\\Gamma",
+      "detail": "Letra griega Gamma mayúscula (Γ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Delta",
+      "label": "\\Delta",
+      "snippet": "\\Delta",
+      "detail": "Letra griega Delta mayúscula (Δ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Theta",
+      "label": "\\Theta",
+      "snippet": "\\Theta",
+      "detail": "Letra griega Theta mayúscula (Θ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Lambda",
+      "label": "\\Lambda",
+      "snippet": "\\Lambda",
+      "detail": "Letra griega Lambda mayúscula (Λ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Pi",
+      "label": "\\Pi",
+      "snippet": "\\Pi",
+      "detail": "Letra griega Pi mayúscula (Π)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Sigma",
+      "label": "\\Sigma",
+      "snippet": "\\Sigma",
+      "detail": "Letra griega Sigma mayúscula (Σ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Phi",
+      "label": "\\Phi",
+      "snippet": "\\Phi",
+      "detail": "Letra griega Phi mayúscula (Φ)",
+      "category": "Griegas"
+    },
+    {
+      "trigger": "\\Omega",
+      "label": "\\Omega",
+      "snippet": "\\Omega",
+      "detail": "Letra griega Omega mayúscula (Ω)",
+      "category": "Griegas"
+    }
+  ],
+  "environments": [
+    {
+      "name": "equation",
+      "bodyTemplate": "${1:E = mc^2}",
+      "detail": "Ecuación centrada y numerada"
+    },
+    {
+      "name": "equation*",
+      "bodyTemplate": "${1:E = mc^2}",
+      "detail": "Ecuación centrada sin numerar",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "align",
+      "bodyTemplate": "${1:a} &= ${2:b} \\\\\n\t${3:c} &= ${4:d}",
+      "detail": "Varias ecuaciones alineadas y numeradas",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "align*",
+      "bodyTemplate": "${1:a} &= ${2:b} \\\\\n\t${3:c} &= ${4:d}",
+      "detail": "Varias ecuaciones alineadas sin numerar",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "gather",
+      "bodyTemplate": "${1:a = b} \\\\\n\t${2:c = d}",
+      "detail": "Varias ecuaciones centradas y numeradas",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "cases",
+      "bodyTemplate": "${1:x} & \\text{si } ${2:x \\ge 0} \\\\\n\t${3:-x} & \\text{si } ${4:x < 0}",
+      "detail": "Definición por casos con llave izquierda",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "pmatrix",
+      "bodyTemplate": "${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}",
+      "detail": "Matriz delimitada por paréntesis",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "bmatrix",
+      "bodyTemplate": "${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}",
+      "detail": "Matriz delimitada por corchetes",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "vmatrix",
+      "bodyTemplate": "${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}",
+      "detail": "Determinante delimitado por barras verticales",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "name": "matrix",
+      "bodyTemplate": "${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}",
+      "detail": "Matriz sin delimitadores",
+      "requiresPackage": "amsmath"
+    }
+  ],
+  "toolbar": [
+    {
+      "group": "math-structures",
+      "groupLabel": "Matemáticas",
+      "display": "inline",
+      "items": [
+        {
+          "id": "frac",
+          "label": "Fracción",
+          "tooltip": "Fracción (\\frac{a}{b})",
+          "snippet": "\\frac{${1:a}}{${2:b}}${0}"
+        },
+        {
+          "id": "sqrt",
+          "label": "Raíz",
+          "tooltip": "Raíz cuadrada (\\sqrt{x})",
+          "snippet": "\\sqrt{${1:x}}${0}"
+        },
+        {
+          "id": "power",
+          "label": "Potencia",
+          "tooltip": "Superíndice o potencia (x^{n})",
+          "snippet": "${1:x}^{${2:n}}${0}"
+        },
+        {
+          "id": "subscript",
+          "label": "Subíndice",
+          "tooltip": "Subíndice (x_{n})",
+          "snippet": "${1:x}_{${2:n}}${0}"
+        },
+        {
+          "id": "sum",
+          "label": "Sumatorio",
+          "tooltip": "Sumatorio (\\sum_{i=1}^{n})",
+          "snippet": "\\sum_{${1:i=1}}^{${2:n}} ${0}"
+        },
+        {
+          "id": "integral",
+          "label": "Integral",
+          "tooltip": "Integral definida (\\int_{a}^{b})",
+          "snippet": "\\int_{${1:a}}^{${2:b}} ${3:f(x)} \\, d${4:x}${0}"
+        },
+        {
+          "id": "limit",
+          "label": "Límite",
+          "tooltip": "Límite (\\lim_{x \\to \\infty})",
+          "snippet": "\\lim_{${1:x \\to \\infty}} ${0}"
+        }
+      ]
+    },
+    {
+      "group": "math-matrices",
+      "groupLabel": "Matrices",
+      "display": "dropdown",
+      "items": [
+        {
+          "id": "pmatrix",
+          "label": "pmatrix",
+          "tooltip": "Matriz con paréntesis",
+          "snippet": "\\begin{pmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{pmatrix}${0}"
+        },
+        {
+          "id": "bmatrix",
+          "label": "bmatrix",
+          "tooltip": "Matriz con corchetes",
+          "snippet": "\\begin{bmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{bmatrix}${0}"
+        },
+        {
+          "id": "vmatrix",
+          "label": "vmatrix",
+          "tooltip": "Determinante con barras verticales",
+          "snippet": "\\begin{vmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{vmatrix}${0}"
+        },
+        {
+          "id": "cases",
+          "label": "cases",
+          "tooltip": "Función definida por casos",
+          "snippet": "\\begin{cases}\n\t${1:x} & \\text{si } ${2:x \\ge 0} \\\\\n\t${3:-x} & \\text{si } ${4:x < 0}\n\\end{cases}${0}"
+        },
+        {
+          "id": "align",
+          "label": "align",
+          "tooltip": "Ecuaciones alineadas",
+          "snippet": "\\begin{align}\n\t${1:a} &= ${2:b} \\\\\n\t${3:c} &= ${4:d}\n\\end{align}${0}"
+        }
+      ]
+    },
+    {
+      "group": "math-symbols",
+      "groupLabel": "Símbolos",
+      "display": "dropdown",
+      "items": [
+        {
+          "id": "sym-alpha",
+          "label": "α",
+          "tooltip": "Alfa (\\alpha)",
+          "snippet": "\\alpha"
+        },
+        {
+          "id": "sym-beta",
+          "label": "β",
+          "tooltip": "Beta (\\beta)",
+          "snippet": "\\beta"
+        },
+        {
+          "id": "sym-gamma",
+          "label": "γ",
+          "tooltip": "Gamma (\\gamma)",
+          "snippet": "\\gamma"
+        },
+        {
+          "id": "sym-delta",
+          "label": "δ",
+          "tooltip": "Delta (\\delta)",
+          "snippet": "\\delta"
+        },
+        {
+          "id": "sym-theta",
+          "label": "θ",
+          "tooltip": "Theta (\\theta)",
+          "snippet": "\\theta"
+        },
+        {
+          "id": "sym-lambda",
+          "label": "λ",
+          "tooltip": "Lambda (\\lambda)",
+          "snippet": "\\lambda"
+        },
+        {
+          "id": "sym-mu",
+          "label": "μ",
+          "tooltip": "Mu (\\mu)",
+          "snippet": "\\mu"
+        },
+        {
+          "id": "sym-pi",
+          "label": "π",
+          "tooltip": "Pi (\\pi)",
+          "snippet": "\\pi"
+        },
+        {
+          "id": "sym-sigma",
+          "label": "σ",
+          "tooltip": "Sigma (\\sigma)",
+          "snippet": "\\sigma"
+        },
+        {
+          "id": "sym-phi",
+          "label": "φ",
+          "tooltip": "Phi (\\phi)",
+          "snippet": "\\phi"
+        },
+        {
+          "id": "sym-omega",
+          "label": "ω",
+          "tooltip": "Omega (\\omega)",
+          "snippet": "\\omega"
+        },
+        {
+          "id": "sym-Delta",
+          "label": "Δ",
+          "tooltip": "Delta mayúscula (\\Delta)",
+          "snippet": "\\Delta"
+        },
+        {
+          "id": "sym-Sigma",
+          "label": "Σ",
+          "tooltip": "Sigma mayúscula (\\Sigma)",
+          "snippet": "\\Sigma"
+        },
+        {
+          "id": "sym-Omega",
+          "label": "Ω",
+          "tooltip": "Omega mayúscula (\\Omega)",
+          "snippet": "\\Omega"
+        },
+        {
+          "id": "sym-infty",
+          "label": "∞",
+          "tooltip": "Infinito (\\infty)",
+          "snippet": "\\infty"
+        },
+        {
+          "id": "sym-leq",
+          "label": "≤",
+          "tooltip": "Menor o igual (\\leq)",
+          "snippet": "\\leq"
+        },
+        {
+          "id": "sym-geq",
+          "label": "≥",
+          "tooltip": "Mayor o igual (\\geq)",
+          "snippet": "\\geq"
+        },
+        {
+          "id": "sym-neq",
+          "label": "≠",
+          "tooltip": "Distinto (\\neq)",
+          "snippet": "\\neq"
+        },
+        {
+          "id": "sym-approx",
+          "label": "≈",
+          "tooltip": "Aproximado (\\approx)",
+          "snippet": "\\approx"
+        },
+        {
+          "id": "sym-pm",
+          "label": "±",
+          "tooltip": "Más o menos (\\pm)",
+          "snippet": "\\pm"
+        },
+        {
+          "id": "sym-times",
+          "label": "×",
+          "tooltip": "Por (\\times)",
+          "snippet": "\\times"
+        },
+        {
+          "id": "sym-in",
+          "label": "∈",
+          "tooltip": "Pertenece (\\in)",
+          "snippet": "\\in"
+        },
+        {
+          "id": "sym-forall",
+          "label": "∀",
+          "tooltip": "Para todo (\\forall)",
+          "snippet": "\\forall"
+        },
+        {
+          "id": "sym-exists",
+          "label": "∃",
+          "tooltip": "Existe (\\exists)",
+          "snippet": "\\exists"
+        },
+        {
+          "id": "sym-Rightarrow",
+          "label": "⇒",
+          "tooltip": "Implica (\\Rightarrow)",
+          "snippet": "\\Rightarrow"
+        }
+      ]
+    }
+  ]
+}

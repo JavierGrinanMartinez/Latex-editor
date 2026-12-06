@@ -1,0 +1,302 @@
+{
+  "id": "core",
+  "name": "Núcleo LaTeX",
+  "description": "Comandos esenciales, estructuras de documento, listas y tablas estándar de LaTeX.",
+  "order": 1,
+  "commands": [
+    {
+      "trigger": "\\section",
+      "label": "\\section{Título}",
+      "snippet": "\\section{${1:Título}}${0}",
+      "detail": "Crea una nueva sección numerada",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\subsection",
+      "label": "\\subsection{Subtítulo}",
+      "snippet": "\\subsection{${1:Subtítulo}}${0}",
+      "detail": "Crea una subsección numerada",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\subsubsection",
+      "label": "\\subsubsection{Subsubtítulo}",
+      "snippet": "\\subsubsection{${1:Subsubtítulo}}${0}",
+      "detail": "Crea una subsubsección numerada",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\paragraph",
+      "label": "\\paragraph{Párrafo}",
+      "snippet": "\\paragraph{${1:Encabezado}}${0}",
+      "detail": "Crea un párrafo con encabezado en línea",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\textbf",
+      "label": "\\textbf{texto}",
+      "snippet": "\\textbf{${1:texto}}${0}",
+      "detail": "Texto en negrita",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\textit",
+      "label": "\\textit{texto}",
+      "snippet": "\\textit{${1:texto}}${0}",
+      "detail": "Texto en cursiva",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\emph",
+      "label": "\\emph{texto}",
+      "snippet": "\\emph{${1:texto}}${0}",
+      "detail": "Texto enfatizado",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\underline",
+      "label": "\\underline{texto}",
+      "snippet": "\\underline{${1:texto}}${0}",
+      "detail": "Texto subrayado",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\texttt",
+      "label": "\\texttt{código}",
+      "snippet": "\\texttt{${1:código}}${0}",
+      "detail": "Texto monoespaciado (código)",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\textsc",
+      "label": "\\textsc{texto}",
+      "snippet": "\\textsc{${1:texto}}${0}",
+      "detail": "Texto en versalitas",
+      "category": "Formato"
+    },
+    {
+      "trigger": "\\item",
+      "label": "\\item",
+      "snippet": "\\item ${1:elemento}${0}",
+      "detail": "Elemento de una lista",
+      "category": "Listas"
+    },
+    {
+      "trigger": "\\label",
+      "label": "\\label{etiqueta}",
+      "snippet": "\\label{${1:etiqueta}}${0}",
+      "detail": "Define una etiqueta para referencias cruzadas",
+      "category": "Referencias"
+    },
+    {
+      "trigger": "\\ref",
+      "label": "\\ref{etiqueta}",
+      "snippet": "\\ref{${1:etiqueta}}${0}",
+      "detail": "Referencia al número de una etiqueta",
+      "category": "Referencias"
+    },
+    {
+      "trigger": "\\eqref",
+      "label": "\\eqref{etiqueta}",
+      "snippet": "\\eqref{${1:etiqueta}}${0}",
+      "detail": "Referencia entre paréntesis a una ecuación",
+      "category": "Referencias",
+      "requiresPackage": "amsmath"
+    },
+    {
+      "trigger": "\\cite",
+      "label": "\\cite{clave}",
+      "snippet": "\\cite{${1:clave}}${0}",
+      "detail": "Cita bibliográfica",
+      "category": "Referencias"
+    },
+    {
+      "trigger": "\\footnote",
+      "label": "\\footnote{nota}",
+      "snippet": "\\footnote{${1:nota al pie}}${0}",
+      "detail": "Inserta una nota al pie de página",
+      "category": "Documento"
+    },
+    {
+      "trigger": "\\usepackage",
+      "label": "\\usepackage{paquete}",
+      "snippet": "\\usepackage{${1:paquete}}${0}",
+      "detail": "Importa un paquete en el preámbulo",
+      "category": "Preámbulo"
+    },
+    {
+      "trigger": "\\includegraphics",
+      "label": "\\includegraphics{ruta}",
+      "snippet": "\\includegraphics[width=${1:0.8}\\textwidth]{${2:ruta}}${0}",
+      "detail": "Inserta una imagen externa",
+      "category": "Figuras",
+      "requiresPackage": "graphicx"
+    },
+    {
+      "trigger": "\\caption",
+      "label": "\\caption{descripción}",
+      "snippet": "\\caption{${1:Descripción}}${0}",
+      "detail": "Título o pie de figura/tabla",
+      "category": "Figuras"
+    },
+    {
+      "trigger": "\\centering",
+      "label": "\\centering",
+      "snippet": "\\centering",
+      "detail": "Centra el contenido dentro de un entorno",
+      "category": "Diseño"
+    },
+    {
+      "trigger": "\\tableofcontents",
+      "label": "\\tableofcontents",
+      "snippet": "\\tableofcontents",
+      "detail": "Genera el índice general del documento",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\maketitle",
+      "label": "\\maketitle",
+      "snippet": "\\maketitle",
+      "detail": "Genera la cabecera con título, autor y fecha",
+      "category": "Estructura"
+    },
+    {
+      "trigger": "\\newpage",
+      "label": "\\newpage",
+      "snippet": "\\newpage",
+      "detail": "Inserta un salto de página",
+      "category": "Diseño"
+    },
+    {
+      "trigger": "\\hline",
+      "label": "\\hline",
+      "snippet": "\\hline",
+      "detail": "Línea horizontal en una tabla",
+      "category": "Tablas"
+    },
+    {
+      "trigger": "\\multicolumn",
+      "label": "\\multicolumn{cols}{alin}{texto}",
+      "snippet": "\\multicolumn{${1:2}}{${2:c}}{${3:contenido}}${0}",
+      "detail": "Combina varias columnas en una celda de tabla",
+      "category": "Tablas"
+    }
+  ],
+  "environments": [
+    {
+      "name": "document",
+      "bodyTemplate": "${1:Contenido del documento}",
+      "detail": "Cuerpo principal del documento LaTeX"
+    },
+    {
+      "name": "itemize",
+      "bodyTemplate": "\\item ${1}",
+      "detail": "Lista con viñetas"
+    },
+    {
+      "name": "enumerate",
+      "bodyTemplate": "\\item ${1}",
+      "detail": "Lista numerada"
+    },
+    {
+      "name": "description",
+      "bodyTemplate": "\\item[${1:Etiqueta}] ${2}",
+      "detail": "Lista de definiciones con etiquetas"
+    },
+    {
+      "name": "tabular",
+      "bodyTemplate": "${1:Col 1} & ${2:Col 2} \\\\\n\t\\hline\n\t${3:Dato 1} & ${4:Dato 2}",
+      "detail": "Tabla con filas y columnas"
+    },
+    {
+      "name": "table",
+      "bodyTemplate": "\\centering\n\t\\begin{tabular}{|c|c|}\n\t\t\\hline\n\t\t${1:Col 1} & ${2:Col 2} \\\\\n\t\t\\hline\n\t\t${3:Dato 1} & ${4:Dato 2} \\\\\n\t\t\\hline\n\t\\end{tabular}\n\t\\caption{${5:Descripción}}\n\t\\label{tab:${6:etiqueta}}",
+      "detail": "Entorno flotante para tablas"
+    },
+    {
+      "name": "figure",
+      "bodyTemplate": "\\centering\n\t\\includegraphics[width=${1:0.8}\\textwidth]{${2:imagen}}\n\t\\caption{${3:Descripción}}\n\t\\label{fig:${4:etiqueta}}",
+      "detail": "Entorno flotante para figuras"
+    },
+    {
+      "name": "center",
+      "bodyTemplate": "${1:Contenido centrado}",
+      "detail": "Centra un bloque de contenido"
+    },
+    {
+      "name": "quote",
+      "bodyTemplate": "${1:Texto de la cita}",
+      "detail": "Cita textual con márgenes indentados"
+    },
+    {
+      "name": "abstract",
+      "bodyTemplate": "${1:Resumen del documento}",
+      "detail": "Sección de resumen del documento"
+    },
+    {
+      "name": "verbatim",
+      "bodyTemplate": "${1:Texto literal sin formato}",
+      "detail": "Texto literal monoespaciado sin interpretar comandos"
+    }
+  ],
+  "toolbar": [
+    {
+      "group": "text-format",
+      "groupLabel": "Formato",
+      "display": "inline",
+      "items": [
+        {
+          "id": "bold",
+          "label": "Negrita",
+          "tooltip": "Texto en negrita (\\textbf)",
+          "snippet": "\\textbf{${1:texto}}${0}",
+          "shortcut": "Ctrl+B"
+        },
+        {
+          "id": "italic",
+          "label": "Cursiva",
+          "tooltip": "Texto en cursiva (\\textit)",
+          "snippet": "\\textit{${1:texto}}${0}",
+          "shortcut": "Ctrl+I"
+        },
+        {
+          "id": "code",
+          "label": "Código",
+          "tooltip": "Texto monoespaciado (\\texttt)",
+          "snippet": "\\texttt{${1:código}}${0}"
+        },
+        {
+          "id": "section",
+          "label": "Sección",
+          "tooltip": "Nueva sección (\\section)",
+          "snippet": "\\section{${1:Título}}${0}"
+        }
+      ]
+    },
+    {
+      "group": "lists-tables",
+      "groupLabel": "Listas y Tablas",
+      "display": "inline",
+      "items": [
+        {
+          "id": "itemize",
+          "label": "Lista",
+          "tooltip": "Lista con viñetas (itemize)",
+          "snippet": "\\begin{itemize}\n\t\\item ${1:elemento}\n\\end{itemize}${0}"
+        },
+        {
+          "id": "enumerate",
+          "label": "Numerada",
+          "tooltip": "Lista numerada (enumerate)",
+          "snippet": "\\begin{enumerate}\n\t\\item ${1:elemento}\n\\end{enumerate}${0}"
+        },
+        {
+          "id": "tabular-2x2",
+          "label": "Tabla 2x2",
+          "tooltip": "Tabla básica de 2 columnas y 2 filas",
+          "snippet": "\\begin{tabular}{|c|c|}\n\t\\hline\n\t${1:A} & ${2:B} \\\\\n\t\\hline\n\t${3:C} & ${4:D} \\\\\n\t\\hline\n\\end{tabular}${0}"
+        }
+      ]
+    }
+  ]
+}
