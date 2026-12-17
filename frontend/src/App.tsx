@@ -8,7 +8,7 @@ import { Toolbar } from './components/Toolbar';
 import { SAMPLE_DOCUMENT } from './data/sampleDocument';
 import { useExtensions } from './hooks/useExtensions';
 import { useLatexCompiler } from './hooks/useLatexCompiler';
-import { checkHealth } from './services/api';
+import { checkHealth, fetchInitialFile } from './services/api';
 import {
   clearSavedDocument,
   DEFAULT_FILENAME,
@@ -72,6 +72,15 @@ export function App() {
     void checkHealth().then((health) => {
       if (!cancelled) {
         setLocalPackagesCount(health.packages?.files.length ?? 0);
+      }
+    });
+    void fetchInitialFile().then((initialFile) => {
+      if (cancelled || !initialFile.hasFile || typeof initialFile.source !== 'string') {
+        return;
+      }
+      setSource(initialFile.source);
+      if (initialFile.filename) {
+        setFilename(normalizeTexFilename(initialFile.filename));
       }
     });
     return () => {

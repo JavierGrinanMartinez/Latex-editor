@@ -122,6 +122,42 @@ export async function fetchExtensions(): Promise<ExtensionsResponse> {
   };
 }
 
+export type InitialFileResponse = {
+  hasFile: boolean;
+  filename?: string;
+  source?: string;
+};
+
+/**
+ * Comprueba si la app fue abierta con un archivo `.tex` desde línea de comandos.
+ */
+export async function fetchInitialFile(): Promise<InitialFileResponse> {
+  try {
+    const response = await fetch('/api/initial-file', { cache: 'no-store' });
+    if (!response.ok) {
+      return { hasFile: false };
+    }
+    const payload = (await response.json()) as Partial<InitialFileResponse>;
+    if (
+      payload &&
+      payload.hasFile === true &&
+      typeof payload.source === 'string'
+    ) {
+      return {
+        hasFile: true,
+        filename:
+          typeof payload.filename === 'string'
+            ? payload.filename
+            : 'documento.tex',
+        source: payload.source,
+      };
+    }
+    return { hasFile: false };
+  } catch {
+    return { hasFile: false };
+  }
+}
+
 /**
  * Convierte una cadena Base64 en un Uint8Array listo para PDF.js.
  */
